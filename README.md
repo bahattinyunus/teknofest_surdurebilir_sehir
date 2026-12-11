@@ -130,9 +130,6 @@ Trabzon/Of ta ilim tahsil eden Bahattin, teknik uzmanlığını kent felsefesiyl
 
 
 
-<p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
-</p>
 
 
 <p align="center">
