@@ -8,7 +8,7 @@
   </a>
 </p>
 
-﻿# 🏙️ CITY-OS: SÜRDÜRÜLEBİLİR METROPOL MİMARİSİ
+﻿# 🏙️ ŞEHİR NABZI: SÜRDÜRÜLEBİLİR METROPOL MİMARİSİ
 > **Geleceğin Kentsel Ekosistemleri İçin Elit Komuta Merkezi**
 
 [![TEKNOFEST 2025](https://img.shields.io/badge/TEKNOFEST-2025-00D2FF.svg?style=for-the-badge&logo=rocket)](https://teknofest.org)
